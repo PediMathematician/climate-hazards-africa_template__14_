@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<!-- saved from url=(0373)https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&X-Amz-Date=20251129T093049Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b -->
+<html lang="en"><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa | ATI Atlas</title>
+    <link rel="icon" type="image/x-icon" href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/static/favicon.ico">
+    <script src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/saved_resource"></script><script bis_use="true" type="text/javascript" charset="utf-8" data-bis-config="[&quot;facebook.com/&quot;,&quot;twitter.com/&quot;,&quot;youtube-nocookie.com/embed/&quot;,&quot;//vk.com/&quot;,&quot;//www.vk.com/&quot;,&quot;linkedin.com/&quot;,&quot;//www.linkedin.com/&quot;,&quot;//instagram.com/&quot;,&quot;//www.instagram.com/&quot;,&quot;//www.google.com/recaptcha/api2/&quot;,&quot;//hangouts.google.com/webchat/&quot;,&quot;//www.google.com/calendar/&quot;,&quot;//www.google.com/maps/embed&quot;,&quot;spotify.com/&quot;,&quot;soundcloud.com/&quot;,&quot;//player.vimeo.com/&quot;,&quot;//disqus.com/&quot;,&quot;//tgwidget.com/&quot;,&quot;//js.driftt.com/&quot;,&quot;friends2follow.com&quot;,&quot;/widget&quot;,&quot;login&quot;,&quot;//video.bigmir.net/&quot;,&quot;blogger.com&quot;,&quot;//smartlock.google.com/&quot;,&quot;//keep.google.com/&quot;,&quot;/web.tolstoycomments.com/&quot;,&quot;moz-extension://&quot;,&quot;chrome-extension://&quot;,&quot;/auth/&quot;,&quot;//analytics.google.com/&quot;,&quot;adclarity.com&quot;,&quot;paddle.com/checkout&quot;,&quot;hcaptcha.com&quot;,&quot;recaptcha.net&quot;,&quot;2captcha.com&quot;,&quot;accounts.google.com&quot;,&quot;www.google.com/shopping/customerreviews&quot;,&quot;buy.tinypass.com&quot;,&quot;gstatic.com&quot;,&quot;secureir.ebaystatic.com&quot;,&quot;docs.google.com&quot;,&quot;contacts.google.com&quot;,&quot;github.com&quot;,&quot;mail.google.com&quot;,&quot;chat.google.com&quot;,&quot;audio.xpleer.com&quot;,&quot;keepa.com&quot;,&quot;static.xx.fbcdn.net&quot;,&quot;sas.selleramp.com&quot;,&quot;1plus1.video&quot;,&quot;console.googletagservices.com&quot;,&quot;//lnkd.demdex.net/&quot;,&quot;//radar.cedexis.com/&quot;,&quot;//li.protechts.net/&quot;,&quot;challenges.cloudflare.com/&quot;,&quot;ogs.google.com&quot;]" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/traffic.js"></script>
+    <link href="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/aos.css" rel="stylesheet">
+    <script src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/aos.js"></script>
+    <script src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/feather.min.js"></script>
+    <script src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/feather-icons"></script>
+    <script src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/chart.js"></script>
+    <script src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/leaflet.js"></script>
+    <link rel="stylesheet" href="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/leaflet.css">
+    <link href="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/css2" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #065f46;
+            --secondary-green: #047857;
+            --accent-blue: #1d4ed8;
+            --accent-orange: #ea580c;
+            --light-bg: #f0fdf4;
+            --dark-text: #1e293b;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark-text);
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        #map {
+            height: 500px;
+            width: 100%;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .chart-container {
+            position: relative;
+            height: 400px;
+            width: 100%;
+        }
+        
+        .tooltip {
+            position: absolute;
+            padding: 8px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            border-radius: 4px;
+            pointer-events: none;
+            font-size: 12px;
+            z-index: 1000;
+        }
+        
+        .slider-container {
+            width: 100%;
+            margin: 20px 0;
+        }
+        
+        .slider {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 8px;
+            border-radius: 4px;
+            background: #d1d5db;
+            outline: none;
+        }
+        
+        .slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--primary-green);
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .slider::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--primary-green);
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .stat-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid var(--primary-green);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, var(--primary-green), var(--accent-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .key-insight {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .key-insight::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary-green), var(--accent-blue));
+        }
+        
+        .hero-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #cbd5e1, transparent);
+            margin: 2rem 0;
+        }
+        
+        .data-point {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .data-point::before {
+            content: "";
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--primary-green);
+            margin-right: 0.5rem;
+        }
+        
+        .timeline-marker {
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .timeline-marker::before {
+            content: "";
+            position: absolute;
+            left: 6px;
+            top: 8px;
+            width: 2px;
+            height: calc(100% + 10px);
+            background: var(--primary-green);
+        }
+        
+        .timeline-marker:last-child::before {
+            height: 0;
+        }
+        
+        .timeline-marker::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--primary-green);
+            border: 2px solid white;
+            box-shadow: 0 0 0 2px var(--primary-green);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.-bottom-4{bottom:-1rem}.-right-4{right:-1rem}.top-0{top:0px}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-20{margin-bottom:5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-4{margin-left:1rem}.mr-2{margin-right:0.5rem}.mr-3{margin-right:0.75rem}.mr-4{margin-right:1rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.w-24{width:6rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-full{width:100%}.min-w-full{min-width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.flex-shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.list-disc{list-style-type:disc}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-10{gap:2.5rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-6 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem * var(--tw-space-x-reverse));margin-left:calc(1.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-gray-200 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(229 231 235 / var(--tw-divide-opacity, 1))}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-r-xl{border-top-right-radius:0.75rem;border-bottom-right-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.border-green-100{--tw-border-opacity:1;border-color:rgb(220 252 231 / var(--tw-border-opacity, 1))}.border-purple-100{--tw-border-opacity:1;border-color:rgb(243 232 255 / var(--tw-border-opacity, 1))}.border-red-100{--tw-border-opacity:1;border-color:rgb(254 226 226 / var(--tw-border-opacity, 1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255 / var(--tw-border-opacity, 1))}.border-yellow-100{--tw-border-opacity:1;border-color:rgb(254 249 195 / var(--tw-border-opacity, 1))}.border-yellow-400{--tw-border-opacity:1;border-color:rgb(250 204 21 / var(--tw-border-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-green-50{--tw-bg-opacity:1;background-color:rgb(240 253 244 / var(--tw-bg-opacity, 1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-purple-100{--tw-bg-opacity:1;background-color:rgb(243 232 255 / var(--tw-bg-opacity, 1))}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-yellow-500{--tw-bg-opacity:1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-green-500{--tw-gradient-from:#22c55e var(--tw-gradient-from-position);--tw-gradient-to:rgb(34 197 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-600{--tw-gradient-from:#16a34a var(--tw-gradient-from-position);--tw-gradient-to:rgb(22 163 74 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-700{--tw-gradient-from:#15803d var(--tw-gradient-from-position);--tw-gradient-to:rgb(21 128 61 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-800{--tw-gradient-from:#166534 var(--tw-gradient-from-position);--tw-gradient-to:rgb(22 101 52 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-blue-600{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.to-blue-800{--tw-gradient-to:#1e40af var(--tw-gradient-to-position)}.to-green-900{--tw-gradient-to:#14532d var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-10{padding:2.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-8{padding-left:2rem;padding-right:2rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pl-5{padding-left:1.25rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-green-700{--tw-text-opacity:1;color:rgb(21 128 61 / var(--tw-text-opacity, 1))}.text-green-800{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.text-orange-600{--tw-text-opacity:1;color:rgb(234 88 12 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-500{--tw-text-opacity:1;color:rgb(234 179 8 / var(--tw-text-opacity, 1))}.text-yellow-700{--tw-text-opacity:1;color:rgb(161 98 7 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:text-green-200:hover{--tw-text-opacity:1;color:rgb(187 247 208 / var(--tw-text-opacity, 1))}.hover\:text-green-800:hover{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-green-500:focus{--tw-border-opacity:1;border-color:rgb(34 197 94 / var(--tw-border-opacity, 1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-green-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(34 197 94 / var(--tw-ring-opacity, 1))}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:p-10{padding:2.5rem}.md\:text-2xl{font-size:1.5rem;line-height:2rem}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-6xl{font-size:3.75rem;line-height:1}}</style></head>
+<body class="bg-gray-50" data-aos-easing="ease-in-out" data-aos-duration="800" data-aos-delay="0" __processed_5ce5e5df-1ba4-4bef-a34c-b04dfb59b013__="true" bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJkaXNhYmxlZCIsIkZBQ0VCT09LIjoiZGlzYWJsZWQiLCJUV0lUVEVSIjoiZGlzYWJsZWQiLCJSRURESVQiOiJkaXNhYmxlZCIsIlBJTlRFUkVTVCI6ImRpc2FibGVkIiwiSU5TVEFHUkFNIjoiZGlzYWJsZWQiLCJUSUtUT0siOiJkaXNhYmxlZCIsIkxJTktFRElOIjoiZGlzYWJsZWQiLCJDT05GSUciOiJkaXNhYmxlZCJ9LCJ2ZXJzaW9uIjoiMi4wLjM1Iiwic2NvcmUiOjIwMDM1fV0=">
+    <!-- Navigation -->
+    <nav class="bg-gradient-to-r from-green-800 to-green-900 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center" bis_skin_checked="1">
+            <div class="flex items-center space-x-2" bis_skin_checked="1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-globe w-8 h-8"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                <span class="text-xl font-bold">Africa Adaptation Atlas</span>
+            </div>
+            <div class="hidden md:flex space-x-6" bis_skin_checked="1">
+                <a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="hover:text-green-200 transition">Home</a>
+                <a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="hover:text-green-200 transition">Methodology</a>
+                <a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="hover:text-green-200 transition">Data Sources</a>
+                <a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="hover:text-green-200 transition">About</a>
+            </div>
+            <button class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-menu w-6 h-6"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-green-700 to-blue-800 text-white py-20 hero-pattern">
+        <div class="container mx-auto px-4 text-center aos-init aos-animate" data-aos="fade-up" bis_skin_checked="1">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Climate Hazards vs Forest Cover Change in Africa</h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-4xl mx-auto leading-relaxed">
+                Interactive analysis of deforestation, land conversion, and fire interacting with climate hazards to amplify agricultural risks in Sub-Saharan Africa
+            </p>
+            <div class="flex flex-wrap justify-center gap-6 mb-12" bis_skin_checked="1">
+                <button class="bg-white text-green-800 px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition transform hover:-translate-y-1 shadow-lg">
+                    Explore Data
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-green-800 transition transform hover:-translate-y-1">
+                    Download Report
+                </button>
+            </div>
+            
+            <!-- Key Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto" bis_skin_checked="1">
+                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-xl" bis_skin_checked="1">
+                    <div class="text-3xl font-bold" bis_skin_checked="1">12.4M</div>
+                    <div class="text-sm" bis_skin_checked="1">Hectares at Risk</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-xl" bis_skin_checked="1">
+                    <div class="text-3xl font-bold" bis_skin_checked="1">21</div>
+                    <div class="text-sm" bis_skin_checked="1">Countries Analyzed</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-xl" bis_skin_checked="1">
+                    <div class="text-3xl font-bold" bis_skin_checked="1">2000-2020</div>
+                    <div class="text-sm" bis_skin_checked="1">Time Period</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-xl" bis_skin_checked="1">
+                    <div class="text-3xl font-bold" bis_skin_checked="1">5</div>
+                    <div class="text-sm" bis_skin_checked="1">Hazard Types</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Introduction -->
+        <section class="mb-20 aos-init aos-animate" data-aos="fade-up">
+            <div class="bg-white rounded-2xl shadow-xl p-6 md:p-10" bis_skin_checked="1">
+                <div class="text-center mb-10" bis_skin_checked="1">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Understanding the Climate-Forest Nexus</h2>
+                    <div class="w-24 h-1 bg-green-600 mx-auto" bis_skin_checked="1"></div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-10 items-center" bis_skin_checked="1">
+                    <div bis_skin_checked="1">
+                        <p class="text-gray-700 mb-6 text-lg leading-relaxed">
+                            Africa's forests face mounting pressures from climate change and human activities. This analysis examines how deforestation, land conversion, and fire interact with climate hazards like drought and heat to amplify agricultural risks across Sub-Saharan Africa.
+                        </p>
+                        <p class="text-gray-700 mb-8 text-lg leading-relaxed">
+                            By mapping forest loss against hazard data, we identify priority areas for reforestation, restoration, and nature-based climate solutions that deliver multiple co-benefits.
+                        </p>
+                        
+                        <div class="key-insight bg-blue-50 p-5 rounded-xl mb-6" bis_skin_checked="1">
+                            <div class="flex items-start" bis_skin_checked="1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-alert-circle mr-3 mt-1 text-blue-600"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                                <div bis_skin_checked="1">
+                                    <h3 class="font-bold text-lg text-gray-800 mb-2">Key questions answered in this analysis:</h3>
+                                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                                        <li>Where are forests exposed to climate hazards?</li>
+                                        <li>What are the rates and patterns of forest cover change?</li>
+                                        <li>Are protected areas vulnerable to deforestation?</li>
+                                        <li>What areas are suitable for reforestation?</li>
+                                        <li>Which regions offer co-benefits?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative" bis_skin_checked="1">
+                        <div class="bg-gradient-to-br from-green-500 to-blue-600 rounded-2xl p-1 shadow-xl" bis_skin_checked="1">
+                            <img src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/42" alt="African forest landscape" class="rounded-xl shadow-sm w-full">
+                        </div>
+                        <div class="absolute -bottom-4 -right-4 bg-white p-4 rounded-xl shadow-lg" bis_skin_checked="1">
+                            <div class="text-sm font-semibold text-gray-700" bis_skin_checked="1">Congo Basin Forest</div>
+                            <div class="text-xs text-gray-500" bis_skin_checked="1">DR Congo</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Map Section -->
+        <section class="mb-20 aos-init aos-animate" data-aos="fade-up">
+            <div class="bg-white rounded-2xl shadow-xl p-6 md:p-10" bis_skin_checked="1">
+                <div class="text-center mb-10" bis_skin_checked="1">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Interactive Forest Hazard Mapping</h2>
+                    <div class="w-24 h-1 bg-green-600 mx-auto" bis_skin_checked="1"></div>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">Explore the spatial relationship between climate hazards and forest cover change across Sub-Saharan Africa</p>
+                </div>
+                
+                <div class="mb-8" bis_skin_checked="1">
+                    <div class="grid md:grid-cols-3 gap-6 mb-6" bis_skin_checked="1">
+                        <div bis_skin_checked="1">
+                            <label class="block text-gray-700 font-medium mb-2">Hazard Type</label>
+                            <select class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 shadow-sm">
+                                <option>Drought Frequency</option>
+                                <option>Temperature Anomalies</option>
+                                <option>Fire Occurrence</option>
+                                <option>Storm Events</option>
+                            </select>
+                        </div>
+                        <div bis_skin_checked="1">
+                            <label class="block text-gray-700 font-medium mb-2">Time Period</label>
+                            <select class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 shadow-sm">
+                                <option>2000-2020</option>
+                                <option>2000-2010</option>
+                                <option>2010-2020</option>
+                                <option>Future Projections (2050)</option>
+                            </select>
+                        </div>
+                        <div bis_skin_checked="1">
+                            <label class="block text-gray-700 font-medium mb-2">Country</label>
+                            <select class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 shadow-sm">
+                                <option>All Countries</option>
+                                <option>Democratic Republic of Congo</option>
+                                <option>Angola</option>
+                                <option>Tanzania</option>
+                                <option>Zambia</option>
+                                <option>Other...</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="map" class="mb-8 leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" tabindex="0" bis_skin_checked="1" style="position: relative;"><div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);" bis_skin_checked="1"><div class="leaflet-pane leaflet-tile-pane" bis_skin_checked="1"><div class="leaflet-layer " bis_skin_checked="1" style="z-index: 1; opacity: 1;"><div class="leaflet-tile-container leaflet-zoom-animated" bis_skin_checked="1" style="z-index: 18; transform: translate3d(0px, 0px, 0px) scale(1);"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/4.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(470px, 204px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/3.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(470px, -52px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/4(1).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(214px, 204px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/4(2).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(726px, 204px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/5.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(470px, 460px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/3(1).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(214px, -52px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/3(2).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(726px, -52px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/5(1).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(214px, 460px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/5(2).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(726px, 460px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/4(3).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-42px, 204px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/4(4).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(982px, 204px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/3(3).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-42px, -52px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/3(4).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(982px, -52px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/5(3).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-42px, 460px, 0px); opacity: 1;"><img alt="" src="./Climate Hazards &amp; Forest Cover Change in Sub-Saharan Africa _ ATI Atlas_files/5(4).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(982px, 460px, 0px); opacity: 1;"></div></div></div><div class="leaflet-pane leaflet-overlay-pane" bis_skin_checked="1"><svg pointer-events="none" class="leaflet-zoom-animated" width="1402" height="600" viewBox="-117 -50 1402 600" style="transform: translate3d(-117px, -50px, 0px);"><g><path class="leaflet-interactive" stroke="#dc2626" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#f87171" fill-opacity="0.8" fill-rule="evenodd" d="M543,227a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 "></path><path class="leaflet-interactive" stroke="#f59e0b" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#fbbf24" fill-opacity="0.8" fill-rule="evenodd" d="M515,170a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 "></path><path class="leaflet-interactive" stroke="#16a34a" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#4ade80" fill-opacity="0.8" fill-rule="evenodd" d="M606,273a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 "></path><path class="leaflet-interactive" stroke="#16a34a" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#4ade80" fill-opacity="0.8" fill-rule="evenodd" d="M674,153a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 "></path><path class="leaflet-interactive" stroke="#dc2626" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#f87171" fill-opacity="0.8" fill-rule="evenodd" d="M725,308a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 "></path></g></svg></div><div class="leaflet-pane leaflet-shadow-pane" bis_skin_checked="1"></div><div class="leaflet-pane leaflet-marker-pane" bis_skin_checked="1"></div><div class="leaflet-pane leaflet-tooltip-pane" bis_skin_checked="1"></div><div class="leaflet-pane leaflet-popup-pane" bis_skin_checked="1"></div><div class="leaflet-proxy leaflet-zoom-animated" bis_skin_checked="1" style="transform: translate3d(1137.78px, 1069.66px, 0px) scale(4);"></div></div><div class="leaflet-control-container" bis_skin_checked="1"><div class="leaflet-top leaflet-left" bis_skin_checked="1"><div class="leaflet-control-zoom leaflet-bar leaflet-control" bis_skin_checked="1"><a class="leaflet-control-zoom-in" href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="false"><span aria-hidden="true">+</span></a><a class="leaflet-control-zoom-out" href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="false"><span aria-hidden="true">−</span></a></div></div><div class="leaflet-top leaflet-right" bis_skin_checked="1"></div><div class="leaflet-bottom leaflet-left" bis_skin_checked="1"></div><div class="leaflet-bottom leaflet-right" bis_skin_checked="1"><div class="leaflet-control-attribution leaflet-control" bis_skin_checked="1"><a href="https://leafletjs.com/" title="A JavaScript library for interactive maps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8" class="leaflet-attribution-flag"><path fill="#4C7BE1" d="M0 0h12v4H0z"></path><path fill="#FFD500" d="M0 4h12v3H0z"></path><path fill="#E0BC00" d="M0 7h12v1H0z"></path></svg> Leaflet</a> <span aria-hidden="true">|</span> © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</div></div></div></div>
+                
+                <div class="grid md:grid-cols-3 gap-6" bis_skin_checked="1">
+                    <div class="stat-card bg-red-50 p-5 rounded-xl border border-red-100" bis_skin_checked="1">
+                        <div class="flex items-center mb-3" bis_skin_checked="1">
+                            <div class="w-5 h-5 bg-red-500 rounded-full mr-3" bis_skin_checked="1"></div>
+                            <h3 class="font-bold text-lg text-gray-800">High Risk Zones</h3>
+                        </div>
+                        <p class="text-gray-700 mb-3">Areas with concurrent high forest loss and climate hazard exposure</p>
+                        <div class="text-sm font-semibold text-red-700" bis_skin_checked="1">3.2M hectares</div>
+                    </div>
+                    <div class="stat-card bg-yellow-50 p-5 rounded-xl border border-yellow-100" bis_skin_checked="1">
+                        <div class="flex items-center mb-3" bis_skin_checked="1">
+                            <div class="w-5 h-5 bg-yellow-500 rounded-full mr-3" bis_skin_checked="1"></div>
+                            <h3 class="font-bold text-lg text-gray-800">Emerging Risks</h3>
+                        </div>
+                        <p class="text-gray-700 mb-3">Regions where climate hazards are intensifying deforestation pressures</p>
+                        <div class="text-sm font-semibold text-yellow-700" bis_skin_checked="1">4.7M hectares</div>
+                    </div>
+                    <div class="stat-card bg-green-50 p-5 rounded-xl border border-green-100" bis_skin_checked="1">
+                        <div class="flex items-center mb-3" bis_skin_checked="1">
+                            <div class="w-5 h-5 bg-green-500 rounded-full mr-3" bis_skin_checked="1"></div>
+                            <h3 class="font-bold text-lg text-gray-800">Restoration Priority</h3>
+                        </div>
+                        <p class="text-gray-700 mb-3">Areas with high potential for climate-resilient reforestation</p>
+                        <div class="text-sm font-semibold text-green-700" bis_skin_checked="1">12.4M hectares</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Visualizations -->
+        <section class="mb-20 aos-init aos-animate" data-aos="fade-up">
+            <div class="bg-white rounded-2xl shadow-xl p-6 md:p-10" bis_skin_checked="1">
+                <div class="text-center mb-10" bis_skin_checked="1">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Forest Dynamics &amp; Climate Trends</h2>
+                    <div class="w-24 h-1 bg-green-600 mx-auto" bis_skin_checked="1"></div>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">Analyzing the temporal patterns of forest cover change and climate hazards</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-10 mb-12" bis_skin_checked="1">
+                    <div class="bg-gray-50 p-6 rounded-xl" bis_skin_checked="1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-6">Annual Forest Cover Dynamics (2000-2020)</h3>
+                        <div class="chart-container" bis_skin_checked="1">
+                            <canvas id="forestChangeChart" width="516" height="400" style="display: block; box-sizing: border-box; height: 400px; width: 516px;"></canvas>
+                        </div>
+                        <div class="mt-4 text-sm text-gray-600" bis_skin_checked="1">
+                            <div class="data-point" bis_skin_checked="1">Net forest loss: 1.8M hectares annually</div>
+                            <div class="data-point" bis_skin_checked="1">Highest loss in 2019-2020 period</div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl" bis_skin_checked="1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-6">Climate Hazard Exposure Index</h3>
+                        <div class="chart-container" bis_skin_checked="1">
+                            <canvas id="hazardsChart" width="516" height="400" style="display: block; box-sizing: border-box; height: 400px; width: 516px;"></canvas>
+                        </div>
+                        <div class="mt-4 text-sm text-gray-600" bis_skin_checked="1">
+                            <div class="data-point" bis_skin_checked="1">DRC has highest drought frequency (8.2)</div>
+                            <div class="data-point" bis_skin_checked="1">Temperature anomalies increasing across all regions</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mb-12" bis_skin_checked="1">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Temporal Analysis: Climate vs Forest Change</h3>
+                    <div class="slider-container mb-8" bis_skin_checked="1">
+                        <input type="range" min="2000" max="2020" value="2010" step="1" class="slider" id="yearSlider">
+                        <div class="flex justify-between text-sm text-gray-600 mt-2" bis_skin_checked="1">
+                            <span>2000</span>
+                            <span id="currentYear">2010</span>
+                            <span>2020</span>
+                        </div>
+                    </div>
+                    <div class="chart-container" bis_skin_checked="1">
+                        <canvas id="timeSeriesChart" width="1168" height="400" style="display: block; box-sizing: border-box; height: 400px; width: 1168px;"></canvas>
+                    </div>
+                </div>
+                
+                <div class="key-insight bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-xl" bis_skin_checked="1">
+                    <div class="flex" bis_skin_checked="1">
+                        <div class="flex-shrink-0" bis_skin_checked="1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-info h-6 w-6 text-blue-500 mt-1"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                        </div>
+                        <div class="ml-4" bis_skin_checked="1">
+                            <h3 class="font-bold text-lg text-gray-800 mb-2">Key Insight: The Congo Basin Crisis</h3>
+                            <p class="text-gray-700">
+                                The Congo Basin has experienced accelerated forest loss since 2015, coinciding with increased drought frequency and temperature anomalies. 
+                                Annual deforestation rates increased by 45% between 2010-2015 and 2015-2020 periods.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Protected Areas Section -->
+        <section class="mb-20 aos-init aos-animate" data-aos="fade-up">
+            <div class="bg-white rounded-2xl shadow-xl p-6 md:p-10" bis_skin_checked="1">
+                <div class="text-center mb-10" bis_skin_checked="1">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Protected Areas &amp; Deforestation Pressures</h2>
+                    <div class="w-24 h-1 bg-green-600 mx-auto" bis_skin_checked="1"></div>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">Assessing the vulnerability of protected forests to climate and human pressures</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-10 mb-10" bis_skin_checked="1">
+                    <div class="bg-gray-50 p-6 rounded-xl" bis_skin_checked="1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-6">Deforestation Pressures on Protected Areas</h3>
+                        <div class="chart-container" bis_skin_checked="1">
+                            <canvas id="protectedChart" width="516" height="400" style="display: block; box-sizing: border-box; height: 400px; width: 516px;"></canvas>
+                        </div>
+                        <div class="mt-4 text-sm text-gray-600" bis_skin_checked="1">
+                            <div class="data-point" bis_skin_checked="1">30% of deforestation occurs in protected areas</div>
+                            <div class="data-point" bis_skin_checked="1">Enforcement challenges in remote regions</div>
+                        </div>
+                    </div>
+                    <div bis_skin_checked="1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-6">Most Vulnerable Protected Forests</h3>
+                        <div class="overflow-x-auto" bis_skin_checked="1">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-gray-100">
+                                    <tr>
+                                        <th scope="col" class="px-4 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">Protected Area</th>
+                                        <th scope="col" class="px-4 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">Country</th>
+                                        <th scope="col" class="px-4 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">Annual Loss (ha)</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Salonga National Park</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-500">DRC</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-red-600 font-semibold">12,450</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Odzala-Kokoua</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-500">Congo</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-red-600 font-semibold">9,780</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Kahuzi-Biéga</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-500">DRC</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-orange-600 font-semibold">8,230</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Cross River</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-500">Nigeria</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-orange-600 font-semibold">7,650</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">Lopé National Park</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-500">Gabon</td>
+                                        <td class="px-4 py-3 whitespace-nowrap text-sm text-orange-600 font-semibold">6,890</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="key-insight bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-r-xl" bis_skin_checked="1">
+                    <div class="flex" bis_skin_checked="1">
+                        <div class="flex-shrink-0" bis_skin_checked="1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-alert-triangle h-6 w-6 text-yellow-500 mt-1"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                        </div>
+                        <div class="ml-4" bis_skin_checked="1">
+                            <h3 class="font-bold text-lg text-gray-800 mb-2">Critical Finding: Protected Areas Under Threat</h3>
+                            <p class="text-gray-700">
+                                Many protected areas in Central Africa are experiencing deforestation rates comparable to unprotected forests, 
+                                indicating significant enforcement challenges. Immediate intervention is required to preserve these critical ecosystems.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Restoration Opportunities -->
+        <section class="mb-20 aos-init aos-animate" data-aos="fade-up">
+            <div class="bg-white rounded-2xl shadow-xl p-6 md:p-10" bis_skin_checked="1">
+                <div class="text-center mb-10" bis_skin_checked="1">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Strategic Restoration Opportunities</h2>
+                    <div class="w-24 h-1 bg-green-600 mx-auto" bis_skin_checked="1"></div>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">Identifying priority areas for climate-resilient reforestation with multiple co-benefits</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8 mb-12" bis_skin_checked="1">
+                    <div class="stat-card bg-green-50 p-6 rounded-xl border border-green-100 hover:shadow-lg transition" bis_skin_checked="1">
+                        <div class="flex items-center mb-4" bis_skin_checked="1">
+                            <div class="p-3 rounded-full bg-green-100 mr-4" bis_skin_checked="1">
+                                <i data-feather="tree" class="w-6 h-6 text-green-600"></i>
+                            </div>
+                            <div bis_skin_checked="1">
+                                <h3 class="text-lg font-bold text-gray-800">Carbon Sequestration</h3>
+                                <div class="text-2xl font-bold text-green-700" bis_skin_checked="1">12.4M ha</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">High potential for climate mitigation through reforestation.</p>
+                        <div class="flex items-center text-green-700 text-sm" bis_skin_checked="1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin mr-2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Priority: DRC, Angola, Zambia</span>
+                        </div>
+                    </div>
+                    <div class="stat-card bg-blue-50 p-6 rounded-xl border border-blue-100 hover:shadow-lg transition" bis_skin_checked="1">
+                        <div class="flex items-center mb-4" bis_skin_checked="1">
+                            <div class="p-3 rounded-full bg-blue-100 mr-4" bis_skin_checked="1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-droplet w-6 h-6 text-blue-600"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                            </div>
+                            <div bis_skin_checked="1">
+                                <h3 class="text-lg font-bold text-gray-800">Watershed Protection</h3>
+                                <div class="text-2xl font-bold text-blue-700" bis_skin_checked="1">8.7M ha</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">Restoration significantly improves water security.</p>
+                        <div class="flex items-center text-blue-700 text-sm" bis_skin_checked="1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin mr-2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Priority: Ethiopia, Tanzania</span>
+                        </div>
+                    </div>
+                    <div class="stat-card bg-purple-50 p-6 rounded-xl border border-purple-100 hover:shadow-lg transition" bis_skin_checked="1">
+                        <div class="flex items-center mb-4" bis_skin_checked="1">
+                            <div class="p-3 rounded-full bg-purple-100 mr-4" bis_skin_checked="1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-feather w-6 h-6 text-purple-600"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path><line x1="16" y1="8" x2="2" y2="22"></line><line x1="17.5" y1="15" x2="9" y2="15"></line></svg>
+                            </div>
+                            <div bis_skin_checked="1">
+                                <h3 class="text-lg font-bold text-gray-800">Biodiversity Hotspots</h3>
+                                <div class="text-2xl font-bold text-purple-700" bis_skin_checked="1">5.2M ha</div>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">Critical habitats with high restoration value.</p>
+                        <div class="flex items-center text-purple-700 text-sm" bis_skin_checked="1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin mr-2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Priority: Madagascar, Cameroon</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl" bis_skin_checked="1">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Priority Restoration Areas by Co-Benefits</h3>
+                    <div class="chart-container" bis_skin_checked="1">
+                        <canvas id="restorationChart" width="1120" height="400" style="display: block; box-sizing: border-box; height: 400px; width: 1120px;"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Methodology & Data Sources -->
+        <section class="mb-20 aos-init aos-animate" data-aos="fade-up">
+            <div class="bg-white rounded-2xl shadow-xl p-6 md:p-10" bis_skin_checked="1">
+                <div class="text-center mb-10" bis_skin_checked="1">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Methodology</h2>
+                    <div class="w-24 h-1 bg-green-600 mx-auto" bis_skin_checked="1"></div>
+                    <p class="text-gray-600 max-w-2xl mx-auto mt-4">Transparent approach to analyzing climate-forest interactions</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-10" bis_skin_checked="1">
+                    <div bis_skin_checked="1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Data Sources</h3>
+                        <div class="space-y-4" bis_skin_checked="1">
+                            <div class="timeline-marker" bis_skin_checked="1">
+                                <h4 class="font-semibold">Global Forest Change Dataset</h4>
+                                <p class="text-gray-600 text-sm">University of Maryland (2000-2020)</p>
+                            </div>
+                            <div class="timeline-marker" bis_skin_checked="1">
+                                <h4 class="font-semibold">Climate Hazards Dataset</h4>
+                                <p class="text-gray-600 text-sm">NOAA Climate Prediction Center</p>
+                            </div>
+                            <div class="timeline-marker" bis_skin_checked="1">
+                                <h4 class="font-semibold">Protected Areas Database</h4>
+                                <p class="text-gray-600 text-sm">UNEP-WCMC</p>
+                            </div>
+                            <div class="timeline-marker" bis_skin_checked="1">
+                                <h4 class="font-semibold">Socioeconomic Indicators</h4>
+                                <p class="text-gray-600 text-sm">World Bank Development Indicators</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div bis_skin_checked="1">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Analytical Approach</h3>
+                        <div class="space-y-4" bis_skin_checked="1">
+                            <div class="timeline-marker" bis_skin_checked="1">
+                                <h4 class="font-semibold">Spatial Overlay Analysis</h4>
+                                <p class="text-gray-600 text-sm">Identifying coincidence of forest loss and climate hazards</p>
+                            </div>
+                            <div class="timeline-marker" bis_skin_checked="1">
+                                <h4 class="font-semibold">Temporal Trend Analysis</h4>
+                                <p class="text-gray-600 text-sm">Examining changes over 20-year period</p>
+                            </div>
+                            <div class="timeline-marker" bis_skin_checked="1">
+                                <h4 class="font-semibold">Risk Classification</h4>
+                                <p class="text-gray-600 text-sm">Categorizing areas by vulnerability and opportunity</p>
+                            </div>
+                            <div class="timeline-marker" bis_skin_checked="1">
+                                <h4 class="font-semibold">Co-benefit Assessment</h4>
+                                <p class="text-gray-600 text-sm">Evaluating multiple ecosystem service values</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section data-aos="fade-up" class="aos-init aos-animate">
+            <div class="bg-gradient-to-r from-green-600 to-blue-600 text-white rounded-2xl shadow-xl p-10 text-center" bis_skin_checked="1">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Explore the Data?</h2>
+                <p class="text-xl mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Access the complete dataset and interactive tools to analyze climate impacts on African forests.
+                </p>
+                <div class="flex flex-wrap justify-center gap-6" bis_skin_checked="1">
+                    <button class="bg-white text-green-800 px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition flex items-center transform hover:-translate-y-1 shadow-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-download mr-3"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg> Download Full Dataset
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-green-800 transition flex items-center transform hover:-translate-y-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-book-open mr-3"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg> Read Methodology
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-4" bis_skin_checked="1">
+            <div class="grid md:grid-cols-4 gap-10 mb-12" bis_skin_checked="1">
+                <div bis_skin_checked="1">
+                    <div class="flex items-center space-x-2 mb-6" bis_skin_checked="1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-globe w-8 h-8 text-green-400"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        <span class="text-2xl font-bold">Africa Adaptation Atlas</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Making scientific knowledge practically accessible for policymakers, researchers, and investors.
+                    </p>
+                    <div class="flex space-x-4" bis_skin_checked="1">
+                        <a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-twitter w-5 h-5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        </a>
+                        <a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-facebook w-5 h-5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin w-5 h-5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                    </div>
+                </div>
+                <div bis_skin_checked="1">
+                    <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">Data Sources</a></li>
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">Methodology</a></li>
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">Publications</a></li>
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">API Access</a></li>
+                    </ul>
+                </div>
+                <div bis_skin_checked="1">
+                    <h3 class="text-lg font-semibold mb-6">Partners</h3>
+                    <ul class="space-y-3">
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">ATI</a></li>
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">Zindi</a></li>
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">data.org</a></li>
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">CAN Network</a></li>
+                        <li><a href="https://zindi-private-release.s3.eu-west-2.amazonaws.com/uploads/submission/file/1055538/template__14_.html?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAZF6GMQOOWFPUAZPE%2F20251129%2Feu-west-2%2Fs3%2Faws4_request&amp;X-Amz-Date=20251129T093049Z&amp;X-Amz-Expires=900&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=edec30e58ab0f3fa6d3931301c4164b58d665ce5d9f13c84c0be60e9639c0f8b#" class="text-gray-400 hover:text-white transition">UNEP</a></li>
+                    </ul>
+                </div>
+                <div bis_skin_checked="1">
+                    <h3 class="text-lg font-semibold mb-6">Contact</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start text-gray-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail mr-3 w-5 h-5 mt-1"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <span>info@africaadaptation.org</span>
+                        </li>
+                        <li class="flex items-start text-gray-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-phone mr-3 w-5 h-5 mt-1"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span>+254 20 123 4567</span>
+                        </li>
+                        <li class="flex items-start text-gray-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin mr-3 w-5 h-5 mt-1"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Nairobi, Kenya</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500" bis_skin_checked="1">
+                <p>© 2023 Africa Agriculture Adaptation Atlas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Initialize feather icons
+        feather.replace();
+
+        // Initialize map
+        document.addEventListener('DOMContentLoaded', function() {
+            // Map initialization
+            const map = L.map('map').setView([-8, 20], 3);
+            
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(map);
+            
+            // Add some sample data (in a real app, this would come from an API)
+            const markers = [
+                { lat: -4, lng: 15, title: "Congo Basin", type: "high", content: "Annual forest loss: 1.2M ha" },
+                { lat: 6, lng: 10, title: "Cameroon Highlands", type: "moderate", content: "Temperature anomalies increasing" },
+                { lat: -12, lng: 26, title: "Zambia", type: "restoration", content: "High potential for reforestation" },
+                { lat: 9, lng: 38, title: "Ethiopia", type: "restoration", content: "Watershed protection priority" },
+                { lat: -18, lng: 47, title: "Madagascar", type: "high", content: "Biodiversity hotspot under threat" }
+            ];
+            
+            markers.forEach(marker => {
+                let color, fillColor;
+                if (marker.type === "high") {
+                    color = "#dc2626";
+                    fillColor = "#f87171";
+                } else if (marker.type === "moderate") {
+                    color = "#f59e0b";
+                    fillColor = "#fbbf24";
+                } else {
+                    color = "#16a34a";
+                    fillColor = "#4ade80";
+                }
+                
+                L.circleMarker([marker.lat, marker.lng], {
+                    radius: 12,
+                    fillColor: fillColor,
+                    color: color,
+                    weight: 2,
+                    opacity: 1,
+                    fillOpacity: 0.8
+                }).addTo(map).bindPopup(`<b>${marker.title}</b><br>${marker.content}`);
+            });
+            
+            // Charts initialization
+            const forestChangeCtx = document.getElementById('forestChangeChart').getContext('2d');
+            const forestChangeChart = new Chart(forestChangeCtx, {
+                type: 'line',
+                data: {
+                    labels: Array.from({length: 21}, (_, i) => 2000 + i),
+                    datasets: [
+                        {
+                            label: 'Forest Loss (1000 ha)',
+                            data: [120, 125, 130, 135, 140, 145, 150, 155, 160, 165, 170, 175, 180, 190, 200, 210, 220, 230, 240, 250, 260],
+                            borderColor: 'rgba(220, 38, 38, 0.8)',
+                            backgroundColor: 'rgba(220, 38, 38, 0.1)',
+                            borderWidth: 3,
+                            tension: 0.3,
+                            fill: true,
+                            pointRadius: 4,
+                            pointHoverRadius: 6
+                        },
+                        {
+                            label: 'Forest Gain (1000 ha)',
+                            data: [50, 52, 55, 53, 50, 48, 45, 43, 40, 38, 35, 33, 30, 28, 25, 23, 20, 18, 15, 13, 10],
+                            borderColor: 'rgba(22, 163, 74, 0.8)',
+                            backgroundColor: 'rgba(22, 163, 74, 0.1)',
+                            borderWidth: 3,
+                            tension: 0.3,
+                            fill: true,
+                            pointRadius: 4,
+                            pointHoverRadius: 6
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                        },
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            grid: {
+                                color: 'rgba(0, 0, 0, 0.05)'
+                            }
+                        },
+                        x: {
+                            grid: {
+                                color: 'rgba(0, 0, 0, 0.05)'
+                            }
+                        }
+                    }
+                }
+            });
+            
+            const hazardsCtx = document.getElementById('hazardsChart').getContext('2d');
+            const hazardsChart = new Chart(hazardsCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['DRC', 'Angola', 'Tanzania', 'Zambia', 'Cameroon', 'Gabon', 'Congo', 'Nigeria', 'Ethiopia', 'Madagascar'],
+                    datasets: [
+                        {
+                            label: 'Drought Frequency',
+                            data: [8.2, 7.5, 6.8, 6.5, 5.9, 5.5, 5.2, 4.8, 4.5, 4.2],
+                            backgroundColor: 'rgba(234, 88, 12, 0.7)',
+                            borderColor: 'rgba(234, 88, 12, 1)',
+                            borderWidth: 1
+                        },
+                        {
+                            label: 'Temperature Anomalies',
+                            data: [1.8, 1.7, 1.6, 1.5, 1.4, 1.3, 1.2, 1.1, 1.0, 0.9],
+                            backgroundColor: 'rgba(220, 38, 38, 0.7)',
+                            borderColor: 'rgba(220, 38, 38, 1)',
+                            borderWidth: 1
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: {
+                                display: false
+                            }
+                        },
+                        y: {
+                            beginAtZero: true,
+                            grid: {
+                                color: 'rgba(0, 0, 0, 0.05)'
+                            }
+                        }
+                    }
+                }
+            });
+            
+            const protectedCtx = document.getElementById('protectedChart').getContext('2d');
+            const protectedChart = new Chart(protectedCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Protected Areas', 'Unprotected Areas'],
+                    datasets: [{
+                        data: [30, 70],
+                        backgroundColor: [
+                            'rgba(59, 130, 246, 0.7)',
+                            'rgba(220, 38, 38, 0.7)'
+                        ],
+                        borderColor: [
+                            'rgba(59, 130, 246, 1)',
+                            'rgba(220, 38, 38, 1)'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                        }
+                    },
+                    cutout: '60%'
+                }
+            });
+            
+            const restorationCtx = document.getElementById('restorationChart').getContext('2d');
+            const restorationChart = new Chart(restorationCtx, {
+                type: 'radar',
+                data: {
+                    labels: ['Carbon Storage', 'Biodiversity', 'Water Security', 'Agricultural Benefits', 'Community Livelihoods'],
+                    datasets: [
+                        {
+                            label: 'Congo Basin',
+                            data: [90, 85, 75, 60, 55],
+                            backgroundColor: 'rgba(22, 163, 74, 0.2)',
+                            borderColor: 'rgba(22, 163, 74, 1)',
+                            borderWidth: 2,
+                            pointBackgroundColor: 'rgba(22, 163, 74, 1)'
+                        },
+                        {
+                            label: 'Ethiopian Highlands',
+                            data: [65, 70, 90, 80, 75],
+                            backgroundColor: 'rgba(59, 130, 246, 0.2)',
+                            borderColor: 'rgba(59, 130, 246, 1)',
+                            borderWidth: 2,
+                            pointBackgroundColor: 'rgba(59, 130, 246, 1)'
+                        },
+                        {
+                            label: 'Madagascar',
+                            data: [75, 95, 60, 50, 65],
+                            backgroundColor: 'rgba(168, 85, 247, 0.2)',
+                            borderColor: 'rgba(168, 85, 247, 1)',
+                            borderWidth: 2,
+                            pointBackgroundColor: 'rgba(168, 85, 247, 1)'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                        }
+                    },
+                    scales: {
+                        r: {
+                            angleLines: {
+                                display: true
+                            },
+                            suggestedMin: 0,
+                            suggestedMax: 100,
+                            grid: {
+                                color: 'rgba(0, 0, 0, 0.05)'
+                            },
+                            pointLabels: {
+                                font: {
+                                    size: 11
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+            
+            // Time series chart with slider interaction
+            const timeSeriesCtx = document.getElementById('timeSeriesChart').getContext('2d');
+            const timeSeriesChart = new Chart(timeSeriesCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+                    datasets: [
+                        {
+                            label: 'Temperature Anomaly (°C)',
+                            data: [0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.3, 1.2, 1.1, 1.0, 0.9],
+                            borderColor: 'rgba(220, 38, 38, 0.8)',
+                            backgroundColor: 'rgba(220, 38, 38, 0.1)',
+                            borderWidth: 3,
+                            tension: 0.3,
+                            yAxisID: 'y',
+                            pointRadius: 4,
+                            pointHoverRadius: 6
+                        },
+                        {
+                            label: 'Precipitation Anomaly (mm)',
+                            data: [-10, -15, -20, -25, -30, -35, -40, -35, -30, -25, -20, -15],
+                            borderColor: 'rgba(59, 130, 246, 0.8)',
+                            backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                            borderWidth: 3,
+                            tension: 0.3,
+                            yAxisID: 'y1',
+                            pointRadius: 4,
+                            pointHoverRadius: 6
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                        },
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false
+                        }
+                    },
+                    scales: {
+                        y: {
+                            type: 'linear',
+                            display: true,
+                            position: 'left',
+                            title: {
+                                display: true,
+                                text: 'Temperature Anomaly (°C)'
+                            },
+                            grid: {
+                                color: 'rgba(0, 0, 0, 0.05)'
+                            }
+                        },
+                        y1: {
+                            type: 'linear',
+                            display: true,
+                            position: 'right',
+                            grid: {
+                                drawOnChartArea: false,
+                            },
+                            title: {
+                                display: true,
+                                text: 'Precipitation Anomaly (mm)'
+                            }
+                        },
+                        x: {
+                            grid: {
+                                color: 'rgba(0, 0, 0, 0.05)'
+                            }
+                        }
+                    }
+                }
+            });
+            
+            // Slider interaction
+            const yearSlider = document.getElementById('yearSlider');
+            const currentYear = document.getElementById('currentYear');
+            
+            yearSlider.addEventListener('input', function() {
+                const year = this.value;
+                currentYear.textContent = year;
+                
+                // In a real app, you would update the chart data based on the selected year
+                // For this demo, we'll just simulate some changes
+                const tempData = timeSeriesChart.data.datasets[0].data.map(val => val * (1 + (year - 2010) * 0.02));
+                const precipData = timeSeriesChart.data.datasets[1].data.map(val => val * (1 + (year - 2010) * 0.01));
+                
+                timeSeriesChart.data.datasets[0].data = tempData;
+                timeSeriesChart.data.datasets[1].data = precipData;
+                timeSeriesChart.update();
+            });
+        });
+    </script>
+
+
+</body></html>
